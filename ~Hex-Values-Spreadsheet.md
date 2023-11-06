@@ -1,3 +1,4 @@
+Link to hex values: https://docs.google.com/spreadsheets/d/1lXqTIx-H2jBPY9bR9uFMwsbWUUqRB4TDyLx2YB6lZiU/edit?usp=sharing <br>
 0x00 - Water<br>
 0x01 - Desert/Ice<br>
 0x02 - Grass<br>
